@@ -7,7 +7,7 @@ require (
 	github.com/creachadair/mds v0.32.0
 	github.com/google/go-cmp v0.7.0
 	golang.org/x/crypto v0.59.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
